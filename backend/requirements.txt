@@ -1,0 +1,15 @@
+livekit-agents[vad,tavus]
+livekit-plugins-google
+livekit-plugins-noise-cancellation
+requests
+python-dotenv
+pydantic-ai-slim[openai,mcp]
+
+tzdata
+flask[async]
+flask
+flask-cors
+livekit-plugins-cartesia
+livekit-plugins-deepgram
+livekit-plugins-silero
+# AIzaSyAWzzJDsh1gpSMDUd-MKlwvi8KRe4qRWAk
