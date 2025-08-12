@@ -12,4 +12,3 @@ flask-cors
 livekit-plugins-cartesia
 livekit-plugins-deepgram
 livekit-plugins-silero
-# AIzaSyAWzzJDsh1gpSMDUd-MKlwvi8KRe4qRWAk

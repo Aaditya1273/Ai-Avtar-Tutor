@@ -1,40 +1,75 @@
-# 🛠️ Setup Instructions
-Add your information to the .env file in the backend folder.
-This should include your API keys, model settings, and any other required variables.
+# 📚 SmartStudy Hub
 
-## Go to the backend folder:
-cd backend
+An **all-in-one student productivity platform** to make learning smarter, faster, and more organized.  
+SmartStudy Hub combines AI, scheduling tools, and adaptive learning to help students stay ahead.
 
+---
 
-## Install requirements:
-pip install -r requirements.txt
+## 🚀 Overview
 
+**Modules Included:**
+1. **🧠 Doubt Clarifier** – Instant AI-powered question answering.
+2. **⏳ Pomodoro Timer** – Boost focus with custom work/rest cycles.
+3. **🗓️ Notion Daily Event Scheduling** – Plan and sync your daily study tasks.
+4. **🤖 Test Tutor (Telegram)** – Adaptive quiz bot with smart scheduling.
+5. **📄 Lecture-to-Flashcard Converter** – Convert PDFs or lectures into ready-to-import Anki decks.
 
-## Start the backend server:
-python server.py
+---
 
+## ✨ Features
 
-## In a new terminal, start the AI agent:
-python agent.py dev
+### 1️⃣ Doubt Clarifier
+- AI answers to any academic question.
+- Context-aware and example-rich responses.
+- Works across multiple subjects.
 
-Now go to the website folder and add your LiveKit URL to the .env file.
+### 2️⃣ Pomodoro Timing
+- Customizable work/break intervals.
+- Audio/visual notifications.
+- Daily productivity statistics.
 
-## Navigate to the website folder:
-cd website
+### 3️⃣ Notion Daily Event Scheduling
+- Create study plans.
+- Automatic syncing with your Notion workspace.
+- Priority-based task coloring.
 
-## Install the frontend dependencies:
-npm i
+### 4️⃣ Test Tutor (Telegram Smart Scheduling)
+- AI chooses quiz topics based on your weak areas.
+- Uses spaced repetition to improve retention.
+- Quick and easy access from Telegram.
 
-npm install @livekit/components-react @livekit/components-styles livekit-client --save
+### 5️⃣ Lecture-to-Flashcard Converter
+**Trigger:** Upload a PDF or YouTube lecture link.  
+**Flow:**
+1. **Input:** PDF or YouTube URL.
+2. **Process:**  
+   - PDF → [PyPDF2](https://pypi.org/project/PyPDF2/) for text extraction.  
+   - Video → [Whisper](https://github.com/openai/whisper) for audio transcription.  
+3. **Summarize:** LLM creates concise study notes.
+4. **Q&A Generation:** Convert notes into Anki-compatible CSV flashcards.
+5. **Delivery:** Discord DM link to download your deck instantly.
 
-## Start the frontend:
-npm run dev
+---
 
-# ✅ Requirements
-Python 3.x installed
+## 🛠️ Tech Stack
 
-nvm installed
+| Component                  | Technology |
+|----------------------------|------------|
+| **Frontend**               | React.js / Next.js |
+| **Backend**                | Python (FastAPI) / Node.js (Express) |
+| **Database**               | PostgreSQL / MongoDB |
+| **AI / NLP**               | OpenAI API / Local LLMs |
+| **Speech-to-Text**         | Whisper |
+| **PDF Processing**         | PyPDF2 |
+| **Flashcard Export**       | CSV for Anki |
+| **Integrations**           | Notion API, Telegram Bot API, Discord Webhooks |
+| **Deployment**             | Vercel / Render / Railway |
 
-Node.js installed
+---
 
+## 📦 Installation & Setup
 
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/yourusername/smartstudy-hub.git
+cd smartstudy-hub
